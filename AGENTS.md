@@ -11,6 +11,8 @@ Estas regras valem para todo o repositório.
 ## Durante a execução
 
 - Execute somente o escopo autorizado. Não avance automaticamente para outra etapa.
+- A `main` está protegida. Faça alterações somente em branches de trabalho autorizadas. A integração na `main` ocorre exclusivamente por Pull Request, conforme o [fluxo de contribuição](CONTRIBUTING.md).
+- Exija revisão técnica e autorização humana explícita antes do merge, mesmo com o mínimo de aprovações do GitHub definido em zero.
 - Não importe nem altere a [baseline](docs/BASELINE.md) sem autorização explícita. A auditoria de segurança deve preceder qualquer importação. Preserve o repositório de origem e os bytes dos três scripts operacionais, inclusive codificação, BOM e finais de linha. Limite futuras adaptações ao instalador operacional conforme D07.
 - Nunca use dados reais de clientes em testes. Use dados sintéticos em ambiente isolado e siga a [política de segurança](SECURITY.md) também nas evidências.
 - Não faça staging, commits, pushes, criação de branches, Issues, Pull Requests, merges, tags, releases, publicações ou outras alterações externas sem autorização específica para a ação.

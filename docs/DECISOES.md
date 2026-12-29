@@ -48,4 +48,29 @@ A CCP também autorizou expressamente a publicação dos 19 arquivos estruturais
 - **D14** — Confirmar os direitos sobre o código e obter aprovação institucional da licença. Não há arquivo `LICENSE` nesta etapa.
 - **D15** — Realizar a auditoria de segurança antes de qualquer importação. O registro documental dos hashes não conclui a auditoria.
 
-As diretrizes de D18 orientam o desenvolvimento futuro. Este checkpoint não configura proteções remotas nem cria workflows executáveis.
+## D18 — Proteção da branch principal
+
+**Implementação parcial.** A configuração e a validação administrativa da proteção foram concluídas na [CKP-000-E.7](checkpoints/CKP-000.md). A API do GitHub retornou `protected: true` para a `main`. Permanecem pendentes os testes funcionais de bloqueio e merge, a automação de build e testes com GitHub Actions e as verificações futuras.
+
+| Configuração do Ruleset | Valor registrado na E.7 |
+| --- | --- |
+| Nome e ID | [protect-main · 30829367](https://github.com/leandroccpinfo-droid/ccp-troca-arq-v3/rules/30829367) |
+| Enforcement | `active` |
+| Alvo | `~DEFAULT_BRANCH` (branch padrão atual `main`) |
+| Criação | 29/12/2026 às 17:26:11 (UTC−3) |
+| Última atualização | 29/12/2026 às 17:27:38 (UTC−3) |
+| Bypass actors | Nenhum |
+| Current user can bypass | `never` |
+| Regras ativas | `deletion`, `non_fast_forward` e `pull_request` |
+
+| Parâmetro de Pull Request | Valor |
+| --- | --- |
+| `required_approving_review_count` | `0` |
+| `required_review_thread_resolution` | `true` |
+| `dismiss_stale_reviews_on_push` | `false` |
+| `require_code_owner_review` | `false` |
+| `require_last_push_approval` | `false` |
+| `require_extra_approval_for_unattributed_changes` | `true` |
+| `allowed_merge_methods` | `merge`, `squash` e `rebase` |
+
+O Ruleset não exige status checks, assinatura de commits ou histórico linear nesta configuração. O [fluxo de contribuição](../CONTRIBUTING.md) exige revisão técnica e autorização humana antes do merge, mesmo com o mínimo de aprovações definido em zero.
