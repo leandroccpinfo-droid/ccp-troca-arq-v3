@@ -16,7 +16,7 @@
 | D10 | Preservar concorrência, locks, journals e contingência. | Manter os mecanismos do motor homologado. |
 | D11 | Avaliar assinatura digital. | Concluir a avaliação antes da distribuição definitiva. |
 | D12 | Começar a prova de conceito pelo gerenciador encapsulado. | Usar ambiente isolado. |
-| D13 | Prever propriedade institucional do repositório pela organização CCP. | Titularidade efetiva divergente, sujeita a confirmação. |
+| D13 | Manter o repositório na conta `leandroccpinfo-droid`. | Aprovada e resolvida em 29/12/2026 por autorização da CCP. |
 | D14 | Prever licença proprietária com código-fonte publicamente disponível. | Condicionada à aprovação institucional e à confirmação dos direitos sobre o código. |
 | D15 | Exigir auditoria de segurança. | Obrigatória antes da importação da baseline. |
 | D16 | Iniciar histórico Git independente. | Sem fork do projeto anterior. |
@@ -35,11 +35,16 @@
 
 O instalador operacional original é o 1.3.1. O número 3.0.0 identifica a versão planejada do novo instalador executável e do produto.
 
+## D13 — Histórico da decisão institucional
+
+A decisão original previa que a organização CCP seria proprietária do repositório. Em 29/12/2026, o responsável técnico confirmou que a CCP autorizou manter o [repositório público](https://github.com/leandroccpinfo-droid/ccp-troca-arq-v3) na conta `leandroccpinfo-droid`. Essa decisão substitui a previsão anterior e resolve a D13.
+
+A CCP também autorizou expressamente a publicação dos 19 arquivos estruturais do [primeiro commit](checkpoints/CKP-000.md). A autorização não abrange a baseline operacional. A D14 permanece pendente quanto à licença e aos direitos sobre o código operacional.
+
 ## Pendências e condições
 
 - **D05** — Escolher entre C# próprio e Inno Setup.
 - **D11** — Avaliar a assinatura digital antes da distribuição definitiva. A adoção ainda não foi decidida.
-- **D13** — O [repositório público](https://github.com/leandroccpinfo-droid/ccp-troca-arq-v3) pertence à conta `leandroccpinfo-droid`. Confirmar a titularidade com a instituição diante da previsão original de propriedade pela organização CCP. Nenhuma transferência foi realizada nesta etapa.
 - **D14** — Confirmar os direitos sobre o código e obter aprovação institucional da licença. Não há arquivo `LICENSE` nesta etapa.
 - **D15** — Realizar a auditoria de segurança antes de qualquer importação. O registro documental dos hashes não conclui a auditoria.
 
