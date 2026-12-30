@@ -50,7 +50,9 @@ A CCP também autorizou expressamente a publicação dos 19 arquivos estruturais
 
 ## D18 — Proteção da branch principal
 
-**Implementação parcial.** A configuração e a validação administrativa da proteção foram concluídas na [CKP-000-E.7](checkpoints/CKP-000.md). A API do GitHub retornou `protected: true` para a `main`. Permanecem pendentes os testes funcionais de bloqueio e merge, a automação de build e testes com GitHub Actions e as verificações futuras.
+**Implementação parcial.** Na E.7, a API do GitHub confirmou `protected: true` para a `main`. Na [E.8](checkpoints/CKP-000.md), os nove testes do [PR #1](https://github.com/leandroccpinfo-droid/ccp-troca-arq-v3/pull/1) foram aprovados. O aceite técnico abrange o fluxo Git, a integração autorizada por Pull Request e a resolução obrigatória das conversas de revisão.
+
+Os bloqueios de exclusão, force push e push direto na `main`, assim como a ausência de bypass, tiveram apenas validação administrativa. Permanecem pendentes a automação de build e testes com GitHub Actions e as verificações futuras da D18.
 
 | Configuração do Ruleset | Valor registrado na E.7 |
 | --- | --- |
